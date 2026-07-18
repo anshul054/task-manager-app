@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "title": "Set up project repository",
+    "description": "Initialize repo, add README and license",
+    "status": "done",
+    "priority": 2,
+    "dueDate": "2026-07-10",
+    "createdAt": "2026-07-01T09:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Design REST API endpoints",
+    "description": "Plan CRUD routes for tasks resource",
+    "status": "in-progress",
+    "priority": 1,
+    "dueDate": "2026-07-20",
+    "createdAt": "2026-07-02T09:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Build React task list UI",
+    "description": "Create components for listing, adding, and filtering tasks",
+    "status": "todo",
+    "priority": 1,
+    "dueDate": "2026-07-25",
+    "createdAt": "2026-07-03T09:00:00.000Z"
+  }
+]
